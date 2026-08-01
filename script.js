@@ -52,11 +52,11 @@ function typeWriter() {
 window.onload = typeWriter;
 
 const photos = [
-"photo1.jpg",
-"photo2.jpg",
-"photo3.jpg",
-"photo4.jpg",
-"photo5.jpg"
+"IMG-20260801-WA0005.jpg",
+"IMG-20260801-WA0006.jpg",
+"IMG-20260801-WA0007.jpg",
+"IMG-20260801-WA0008.jpg",
+"IMG-20260801-WA0009.jpg"
 ];
 
 let current = 0;

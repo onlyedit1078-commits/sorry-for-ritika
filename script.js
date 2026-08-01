@@ -50,7 +50,6 @@ function typeWriter() {
 }
 
 window.onload = typeWriter;
-
 const photos = [
 "IMG-20260801-WA0005.jpg",
 "IMG-20260801-WA0006.jpg",
@@ -58,7 +57,6 @@ const photos = [
 "IMG-20260801-WA0008.jpg",
 "IMG-20260801-WA0009.jpg"
 ];
-
 let current = 0;
 
 setInterval(() => {
